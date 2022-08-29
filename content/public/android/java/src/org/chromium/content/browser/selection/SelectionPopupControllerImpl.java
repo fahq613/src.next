@@ -1937,6 +1937,11 @@ public class SelectionPopupControllerImpl extends ActionModeCallbackHelper
     }
 
     @Override
+    public ObservableSupplier<Boolean> isSelectActionBarShowingSupplier() {
+        return mIsActionBarShowingSupplier;
+    }
+
+    @Override
     public ActionModeCallbackHelper getActionModeCallbackHelper() {
         return this;
     }
